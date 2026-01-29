@@ -1,0 +1,490 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+header {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+nav {
+    width: 100%;
+    margin: auto;
+    padding: 24px 40px;
+
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.left-side img {
+    width: 50px;
+    margin-right: 6px;
+}
+
+.left.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.left.menu a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 14px;
+
+}
+
+.left.menu a:hover {
+    color: #00754a;
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.location p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    color: #000;
+}
+
+.location:hover p {
+    color: #00754a;
+}
+
+.location img {
+    width: 20px;
+    height: 20px;
+}
+
+.location:hover img {
+    filter: brightness(0) saturate(100%) invert(28%) sepia(93%) saturate(749%) hue-rotate(122deg) brightness(92%) contrast(101%);
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.buttons button {
+    padding: 7px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.buttons button:first-child {
+    background-color: white;
+    border: 1px solid black;
+}
+
+.buttons button:first-child:hover {
+    background-color: #f2f2f2;
+}
+
+.buttons button:last-child {
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+.buttons button:last-child:hover {
+    background-color: #333;
+}
+
+main {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.promo {
+    background-color: #2f4a2c;
+    width: 95%;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 40px;
+    padding-bottom: 30px;
+}
+
+.inner-div-promo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner-div-promo p {
+    color: white;
+    font-size: 20px;
+    font-weight: 550;
+    padding: 8px 18px;
+
+}
+
+.inner-div-promo button {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    opacity: 1;
+
+}
+
+.inner-div-promo button:hover {
+    background-color: #00754a;
+}
+
+.main-container {
+    width: 95%;
+    height: 100%;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+.leftside-contant,
+.rightside-contant {
+    width: 50%;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    color: white;
+}
+
+.rightside-contant {
+    background-color: #01603d;
+}
+
+.inner-div-rightside {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 75px 20px;
+}
+
+.inner-div-rightside p {
+    width: 460px;
+}
+
+.rightside-contant .inner-div-rightside h4 {
+    max-width: 520px;
+    margin: 0 auto 25px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.rightside-contant .inner-div-rightside p {
+    max-width: 620px;
+    margin: 0 auto 32px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.rightside-contant:not(.light-section):not(.beige-part) .inner-div-rightside button {
+    background-color: #01603d;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 18px;
+    border-radius: 9999px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.rightside-contant:not(.light-section):not(.beige-part) .inner-div-rightside button:hover {
+    background-color: #1b4d3c;
+}
+
+.light-section .inner-div-rightside button {
+    background-color: transparent;
+    color: #00754a;
+    border: 1px solid #00754a;
+
+    padding: 10px 22px;
+    border-radius: 9999px;
+    font-weight: 600;
+}
+
+.light-section .inner-div-rightside button:hover {
+    background-color: #00754a;
+
+}
+
+.beige-part .inner-div-rightside button {
+    background-color: #00754a;
+    color: white;
+    border: none;
+
+    padding: 12px 28px;
+    border-radius: 9999px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.beige-part .inner-div-rightside button:hover {
+    background-color: #106345eb;
+}
+
+.rightside-contant:not(.light-section) .inner-div-rightside button:hover {
+    background-color: #147152e0;
+
+}
+
+.light-section {
+    background-color: #f6f5f3;
+    color: #00754a;
+}
+
+.light-section h4,
+.light-section p {
+    color: #00754a
+}
+
+.light-section button {
+    background-color: transparent;
+    font-weight: 600;
+    border: 1px solid #00754a;
+    color: #00754a;
+}
+
+.light-section .inner-div-rightside button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 22px;
+    border-radius: 9999px;
+    border: 1px solid #00754a;
+
+    background-color: transparent;
+    color: #00754a;
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.light-section .inner-div-rightside button :hover {
+    background-color: #00754a;
+
+}
+
+.rightside-contant .inner-div-rightside button:hover {
+    background-color: #a3c3b884;
+}
+
+.light-section .inner-div-rightside {
+    padding: 55px 20px;
+}
+
+.leftside-contant img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container {
+    align-items: stretch;
+}
+
+.beige-part {
+    background-color: #d9d9b6;
+    color: #1e3932;
+}
+
+.beige-part h4,
+.beige-part p {
+    color: #1e3932;
+}
+
+.beige-part .inner-div-rightside button {
+    background-color: #00754a;
+    color: #ffffff;
+    border: none;
+
+    padding: 12px 28px;
+    border-radius: 9999px;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.beige-part .inner-div-rightside button:hover {
+    background-color: #005c3b;
+}
+
+#second-button {
+    background-color: white;
+    color : #005c3b;
+}
+#second-button:hover {
+    background-color: #a5d8c6;
+
+}
+
+.rightside-contant .inner-div-rightside button.white-button {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+
+    padding: 10px 26px;
+    border-radius: 9999px;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.rightside-contant .inner-div-rightside button.white-button:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.description {
+    
+    width: 50%;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 100;
+   
+}
+.para1, .para2{
+    
+    display: flex;
+    padding: 5px;
+    line-height: 25px;
+}
+.para2{
+    margin-top: 80px;
+
+}
+
+footer {
+    width: 100%;
+    padding: 48px 40px;
+    border-top: 1px solid #e5e5e5;
+   
+}
+
+.firstpart {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+footer h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    color: #000;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer li {
+    margin-bottom: 14px;
+}
+
+footer a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #6b6b6b;
+    line-height: 1.6;
+}
+
+footer a:hover {
+    color: #000;
+}
+.last-footer {
+    border-top: 1px solid #e5e5e5;
+    padding-top: 32px;
+    width: 100%;
+    margin: 0 auto;
+}
+.second-part {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.second-part a {
+    width: 36px;
+    height: 36px;
+    background: #000;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+.details ul {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+}
+
+.details a {
+    font-size: 14px;
+    color: #000;
+}
+.last-line{
+    padding-top: 25px;
+    display: flex;
+    font-size: 13px;
+    color: grey;
+}
